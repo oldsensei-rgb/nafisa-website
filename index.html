@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nafisa Rahman | Personal Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #fff1f5, #f3eaff, #fff8ef);
+    min-height: 100vh;
+    color: #49394b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 15px;
+}
+
+.container {
+    width: 100%;
+    max-width: 850px;
+    background: rgba(255,255,255,0.75);
+    border: 1px solid rgba(255,255,255,0.9);
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(115,75,110,0.13);
+    animation: appear 1s ease;
+}
+
+.hero {
+    text-align: center;
+    padding: 55px 20px 35px;
+    background: linear-gradient(135deg, #fbd8e4, #e9dcfa);
+}
+
+.tag {
+    display: inline-block;
+    background: white;
+    padding: 7px 17px;
+    border-radius: 30px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #9b638b;
+    margin-bottom: 25px;
+}
+
+.profile-img {
+    width: 155px;
+    height: 155px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid white;
+    box-shadow: 0 8px 25px rgba(80,40,70,0.18);
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 6vw, 46px);
+    color: #593b57;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #80617d;
+}
+
+.content {
+    padding: 35px;
+}
+
+.info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-bottom: 35px;
+}
+
+.info-card {
+    background: #fff8fc;
+    border: 1px solid #f5e3f0;
+    padding: 22px;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.info-card small {
+    color: #a17c9c;
+    letter-spacing: 1px;
+}
+
+.info-card h3 {
+    margin-top: 8px;
+    color: #704c70;
+    font-size: 20px;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    color: #654865;
+    margin-bottom: 15px;
+}
+
+.about {
+    line-height: 1.9;
+    font-size: 14px;
+    color: #806e7d;
+    margin-bottom: 30px;
+}
+
+.hobby {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.hobby span {
+    background: #f4e8fa;
+    padding: 10px 17px;
+    border-radius: 30px;
+    font-size: 13px;
+    color: #805e8b;
+}
+
+.quote {
+    margin-top: 35px;
+    padding: 25px;
+    background: linear-gradient(135deg, #fff0f5, #f1eaff);
+    border-radius: 18px;
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-style: italic;
+    color: #805b7c;
+}
+
+footer {
+    text-align: center;
+    padding: 22px;
+    font-size: 12px;
+    color: #a38ba0;
+}
+
+button {
+    display: block;
+    margin: 25px auto 0;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 30px;
+    background: #a77aab;
+    color: white;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #805b8a;
+    transform: translateY(-3px);
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width: 550px) {
+    .content {
+        padding: 24px;
+    }
+
+    .info {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header class="hero">
+
+        <div class="tag">✿ PERSONAL PORTFOLIO ✿</div>
+
+        <img src="picture.jpg"
+             alt="Nafisa Rahman"
+             class="profile-img">
+
+        <h1>Nafisa Rahman</h1>
+
+        <p class="subtitle">
+            Dreamer | Learner | Explorer
+        </p>
+
+    </header>
+
+    <main class="content">
+
+        <div class="info">
+
+            <div class="info-card">
+                <small>STUDENT NAME</small>
+                <h3>Nafisa Rahman</h3>
+            </div>
+
+            <div class="info-card">
+                <small>ROLL NUMBER</small>
+                <h3>331</h3>
+            </div>
+
+        </div>
+
+        <section>
+            <h2 class="section-title">A Little About Me</h2>
+
+            <p class="about">
+                Hello! I am Nafisa Rahman.
+                I believe in learning something new every day
+                and making beautiful memories along the way.
+                Welcome to my little corner of the internet!
+            </p>
+        </section>
+
+        <section>
+            <h2 class="section-title">My Hobbies</h2>
+
+            <p class="about">
+                I love reading books and discovering new ideas
+                that inspire my imagination.
+                I also enjoy travelling and exploring the beauty
+                of nature.
+            </p>
+
+            <div class="hobby">
+                <span>📚 Reading</span>
+                <span>🌸 Travelling</span>
+                <span>🌿 Exploring Nature</span>
+            </div>
+        </section>
+
+        <div class="quote">
+            "Collect moments, not things."
+        </div>
+
+        <button onclick="showMessage()">
+            Click for a Surprise ✨
+        </button>
+
+    </main>
+
+    <footer>
+        Made with ♡ for Nafisa Rahman
+        <br>
+        © 2026 Personal Portfolio
+    </footer>
+
+</div>
+
+<script>
+function showMessage() {
+    alert("Keep dreaming, keep growing, Nafisa! ♡");
+}
+</script>
+
+</body>
+</html>
